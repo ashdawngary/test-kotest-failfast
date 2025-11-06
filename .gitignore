@@ -1,0 +1,9 @@
+# Build outputs
+.gradle/
+build/
+
+# IDE files
+.idea/
+
+# OS metadata
+.DS_Store
