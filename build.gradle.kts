@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "1.8.20"
+    kotlin("jvm") version "2.2.20"
 }
 
 repositories {
@@ -7,17 +7,17 @@ repositories {
 }
 
 dependencies {
+    // Keep all Kotlin libs on the same version as the plugin:
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:2.2.20"))
     implementation(kotlin("stdlib"))
 
-    testImplementation("io.kotest:kotest-runner-junit5:5.6.1")
-    testImplementation("io.kotest:kotest-assertions-core:5.6.1")
+    testImplementation("io.kotest:kotest-runner-junit5:6.0.4")
+    testImplementation("io.kotest:kotest-assertions-core:6.0.4")
 }
 
 tasks.test {
     useJUnitPlatform()
-    testLogging {
-        events("passed", "skipped", "failed")
-    }
+    testLogging { events("passed", "skipped", "failed") }
 }
 
 kotlin {

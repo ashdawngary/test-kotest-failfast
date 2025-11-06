@@ -1,5 +1,6 @@
 import io.kotest.core.spec.style.FunSpec
 
+@OptIn(io.kotest.common.ExperimentalKotest::class)
 class FunSpecRootFailfastSpec : FunSpec() {
     init {
         failfast = true
